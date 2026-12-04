@@ -1,0 +1,39 @@
+{
+  "name": "magpie-stepcode-local",
+  "version": "0.1.0",
+  "description": "StepFun Step Plan as a magpie provider: reads the key StepCode already saved on this machine (or a pasted key), live models, Step Plan windows and pay-as-you-go balance. Sends StepCode desktop client headers (see README).",
+  "type": "module",
+  "main": "./index.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tainyiyun/magpie-stepcode-local.git"
+  },
+  "homepage": "https://github.com/tainyiyun/magpie-stepcode-local#readme",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "stepcode",
+    "stepfun",
+    "step-plan"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test index.test.mjs"
+  },
+  "magpie": {
+    "name": "StepCode Local",
+    "summary": {
+      "en": "Unofficial: StepFun Step Plan through the key StepCode already saved on this machine, or a pasted key. Live models, 5-hour and 7-day windows, credits and pay-as-you-go balance. Sends StepCode desktop client headers (x-step-client); read the README before use.",
+      "zh": "非官方：用本机 StepCode 已保存的 key（或粘贴的 key）接入 StepFun Step Plan。实时模型、5 小时与 7 天窗口、积分和按量付费余额。请求会带 StepCode 桌面端的客户端标识头（x-step-client），使用前请先读 README。"
+    },
+    "maxConcurrency": 4,
+    "icon": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%232563eb'/%3E%3Ctext x='12' y='16' font-size='11' font-weight='700' text-anchor='middle' fill='white' font-family='Arial'%3ESC%3C/text%3E%3C/svg%3E"
+  }
+}
